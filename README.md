@@ -28,7 +28,7 @@ Seit 2026 bin ich zusätzlich **selbstständig im Bereich Maskenbild** tätig (e
 
 Mein **Freiwilliges Soziales Jahr (FSJ) im Bereich Verwaltung / Administration beim DRK-Kreisverband Münster e. V.** habe ich von August 2025 bis September 2026 absolviert.
 
-Mein ehrenamtliches Engagement beim DRK Münster führe ich fort: Seit Juli 2025 engagiere ich mich im Bereich **Blutspende**. Seit September 2026 bin ich zusätzlich im **Katastrophenschutz** ehrenamtlich aktiv.
+Mein ehrenamtliches Engagement beim DRK Münster führe ich fort: Seit Juli 2025 engagiere ich mich im Bereich **Blutspende**. Seit September 2026 bin ich zusätzlich im **Katastrophenschutz** ehrenamtlich aktiv. An der Fachdienstausbildung Sanität nahm ich 2026 teil; schriftlicher Prüfungsteil und Reanimation bestanden, der praktische Teil und der Gesamtabschluss stehen noch aus.
 
 ## Deutsch & weitere Qualifikationen
 
