@@ -8,9 +8,11 @@
 
 Ich bin Bachelorabsolvent im Bereich Rechnungswesen und Besteuerung mit ZAB-Zeugnisbewertung auf deutscher Bachelor-Ebene. Berufliche Erfahrung habe ich in Verwaltung, Sachbearbeitung und internationaler Logistik sowie in unterschiedlichen Arbeitsumfeldern in Deutschland, den Niederlanden, Ungarn und der Ukraine gesammelt.
 
-## Nächster beruflicher Schritt
+## Aktuelle Tätigkeiten & nächster beruflicher Schritt
 
 Ab Januar 2027 ist eine Tätigkeit als **Lehrkraft für Deutsch (A1/A2) bei der Sprachschule Aktiv** geplant.
+
+Seit 2026 bin ich zusätzlich **selbstständig im Bereich Maskenbild** tätig (eigenes Gewerbe). Ich gestalte realistische Maskenbilder für Fallbeispiele und Übungsszenarien in Aus- und Fortbildungen.
 
 ## Schwerpunkte
 
@@ -30,7 +32,7 @@ Mein ehrenamtliches Engagement beim DRK Münster führe ich fort: Seit Juli 2025
 
 ## Deutsch & weitere Qualifikationen
 
-Der C1-Deutschkurs wurde am 18. Dezember 2026 abgeschlossen. Nachgewiesenes Deutschniveau: B2.
+Der C1-Deutschkurs wurde am 18. Dezember 2026 abgeschlossen.
 
 - Führerschein Klasse B – seit Dezember 2026.
 
