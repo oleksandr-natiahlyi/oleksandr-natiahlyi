@@ -8,6 +8,10 @@
 
 Ich bin Bachelorabsolvent im Bereich Rechnungswesen und Besteuerung mit ZAB-Zeugnisbewertung auf deutscher Bachelor-Ebene. Berufliche Erfahrung habe ich in Verwaltung, Sachbearbeitung und internationaler Logistik sowie in unterschiedlichen Arbeitsumfeldern in Deutschland, den Niederlanden, Ungarn und der Ukraine gesammelt.
 
+## Nächster beruflicher Schritt
+
+Ab Januar 2027 ist eine Tätigkeit als **Lehrkraft für Deutsch (A1/A2) bei der Sprachschule Aktiv** geplant.
+
 ## Schwerpunkte
 
 - Verwaltung und strukturierte Sachbearbeitung
@@ -24,11 +28,11 @@ Mein **Freiwilliges Soziales Jahr (FSJ) im Bereich Verwaltung / Administration b
 
 Mein ehrenamtliches Engagement beim DRK Münster führe ich fort: Seit Juli 2025 engagiere ich mich im Bereich **Blutspende**. Seit September 2026 bin ich zusätzlich im **Katastrophenschutz** ehrenamtlich aktiv.
 
-Ein Kompaktkurs im Katastrophenschutz ist für Ende Februar 2027 geplant.
+## Deutsch & weitere Qualifikationen
 
-## Deutsch – laufende Weiterbildung
+Der C1-Deutschkurs wurde am 18. Dezember 2026 abgeschlossen. Nachgewiesenes Deutschniveau: B2.
 
-Der C1-Deutschkurs läuft bis zum 18. Dezember 2026. Nachgewiesenes Deutschniveau: B2.
+- Führerschein Klasse B – seit Dezember 2026.
 
 ## Kontakt & Profile
 
