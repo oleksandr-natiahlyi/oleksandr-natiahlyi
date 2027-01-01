@@ -10,7 +10,7 @@ Ich bin Bachelorabsolvent im Bereich Rechnungswesen und Besteuerung mit ZAB-Zeug
 
 ## Aktuelle Tätigkeiten & nächster beruflicher Schritt
 
-Ab Januar 2027 ist eine Tätigkeit als **freiberufliche Lehrkraft (Honorarkraft) für Deutsch (A1/A2) bei der Sprachschule Aktiv** geplant.
+Seit Januar 2027 bin ich als **freiberufliche Lehrkraft (Honorarkraft) für Deutsch (A1/A2) bei der Sprachschule Aktiv** tätig.
 
 Seit 2026 bin ich zusätzlich **selbstständig im Bereich Maskenbild** tätig (eigenes Gewerbe). Ich gestalte realistische Maskenbilder für Fallbeispiele und Übungsszenarien in Aus- und Fortbildungen.
 
